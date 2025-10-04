@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stronic Holdings - Financial & E-Commerce Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <nav class="primary-nav">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>STRONIC HOLDINGS</h1>
+                </a>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search Stronic Holdings...">
+                <button id="search-btn">Search</button>
+            </div>
+            
+            <div class="nav-actions">
+                <a href="index.html" class="nav-link"> Home</a>
+                
+                <!-- Services Dropdown -->
+                <div class="dropdown-container">
+                    <a href="services.html" class="nav-link dropdown-toggle" data-dropdown="services">
+                         Services
+                        <span class="dropdown-indicator">▾</span>
+                    </a>
+                    <div class="dropdown-content services-dropdown" id="services-dropdown">
+                        <div class="dropdown-grid">
+                            <div class="dropdown-column">
+                                <h4>STRONIC FINANCE</h4>
+                                <a href="#" class="dropdown-link"> Quick loans</a>
+                                <a href="#" class="dropdown-link"> Asset management</a>
+                                <a href="#" class="dropdown-link"> Investment planning</a>
+                            </div>
+                            <div class="dropdown-column">
+                                <h4>STRONIC LEGAL SERVICES</h4>
+                                <a href="#" class="dropdown-link"> Corporate Law</a>
+                                <a href="#" class="dropdown-link"> Contract Review</a>
+                                <a href="#" class="dropdown-link"> Compliance</a>
+                            </div>
+                            <div class="dropdown-column">
+                                <h4>STRONIC IMMIGRATION SERVICES</h4>
+                                <a href="#" class="dropdown-link"> Visa Services</a>
+                                <a href="#" class="dropdown-link"> Work Permits</a>
+                                <a href="#" class="dropdown-link"> Student Passes</a>
+                                <a href="#" class="dropdown-link"> Citizenship</a>
+                                <a href="#" class="dropdown-link"> Residency</a>
+
+                            </div>
+                            <div class="dropdown-column">
+                                <h4>STRONIC MARKET</h4>
+                                <a href="#" class="dropdown-link"> Shopping</a>
+                                <a href="#" class="dropdown-link"> Market Analysis</a>
+                                <a href="#" class="dropdown-link"> Best Sellers</a>
+                            </div>
+                            <div class="dropdown-column promo-column">
+                                <div class="promo-box">
+                                    
+                                    <p>Schedule your consultation</p>
+                                    <a href="contact.html" class="promo-button">Get Started</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- About Dropdown -->
+                <div class="dropdown-container">
+                    <a href="about.html" class="nav-link dropdown-toggle" data-dropdown="about">
+                         About
+                        <span class="dropdown-indicator">▾</span>
+                    </a>
+                    <div class="dropdown-content about-dropdown" id="about-dropdown">
+                        <div class="dropdown-grid">
+                            <div class="dropdown-column">
+                                <h4>Our Story</h4>
+                                <a href="#" class="dropdown-link"> Company History</a>
+                                <a href="#" class="dropdown-link"> Our Team</a>
+                                <a href="#" class="dropdown-link"> Our Values</a>
+                            </div>
+                            <div class="dropdown-column">
+                                <h4>Careers</h4>
+                                <a href="#" class="dropdown-link"> Job Openings</a>
+                                <a href="#" class="dropdown-link"> Training Programs</a>
+                                <a href="#" class="dropdown-link"> Internships</a>
+                            </div>
+                            <div class="dropdown-column promo-column">
+                                <div class="promo-box">
+                                    
+                                    <p>Discover career opportunities</p>
+                                    <a href="#" class="promo-button">View Careers</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Dropdown -->
+                <div class="dropdown-container">
+                    <a href="contact.html" class="nav-link dropdown-toggle" data-dropdown="contact">
+                         Contact
+                        <span class="dropdown-indicator">▾</span>
+                    </a>
+                    <div class="dropdown-content contact-dropdown" id="contact-dropdown">
+                        <div class="dropdown-grid">
+                            <div class="dropdown-column">
+                                <h4>Get In Touch</h4>
+                                <a href="mailto:info@stronicholdings.com" class="dropdown-link"> Email Us</a>
+                                <a href="tel:+25612345678" class="dropdown-link">📱 Call Us</a>
+                                <a href="#" class="dropdown-link">💬 Live Chat</a>
+                                <a href="contact.html" class="dropdown-link"> Contact Form</a>
+                            </div>
+                            
+                            <div class="dropdown-column promo-column">
+                                <div class="promo-box">
+                                    
+                                    <p>Response within 24 hours</p>
+                                    <a href="contact.html" class="promo-button">Send Message</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Cart -->
+   
+
+            </div>
+        </nav>
+        
+        <!-- Secondary Navigation -->
+        <nav class="secondary-nav">
+            <div class="nav-wrapper">
+                <a href="services.html">All Services</a>
+                <a href="#">Money Lending</a>
+                <a href="#">Legal Advisory</a>
+                <a href="#">Tax Advisory</a>
+                <a href="#">Immigration Advisory</a>
+                <a href="products.html">E-Commerce Store</a>
+            </div>
+        </nav>
+    </header>
+
+   <!-- MAIN CONTENT -->
+    <main>
+        <!-- HERO CAROUSEL -->
+        <section class="hero-section">
+            <div class="carousel-container">
+                <div class="carousel">
+                    <div class="carousel-slide active">
+                        <img src="IMAGES/desk-3139127_1280.jpg" alt="Financial Consulting">
+                        <div class="carousel-caption">
+                            <h2>STRONIC FINANCE</h2>
+                            <p>Secure your financial future</p>
+                            <a href="services.html" class="cta-button">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="IMAGES/cardmapr-nl-pwxESDWRwDE-unsplash.jpg" alt="Legal Services">
+                        <div class="carousel-caption">
+                            <h2>STRONIC CONSULTING</h2>
+                            <p>Trusted legal advice</p>
+                            <a href="services.html" class="cta-button">Get Started</a>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="IMAGES/hunters-race-MYbhN8KaaEc-unsplash.jpg" alt="Immigration Services">
+                        <div class="carousel-caption">
+                            <h2>STRONIC LEGAL SERVICES</h2>
+                            <p>Navigate global opportunities</p>
+                            <a href="services.html" class="cta-button">Consult Now</a>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="IMAGES/jeremy-dorrough-wdtF-f4qBdU-unsplash.jpg" alt="Immigration Advisory">
+                        <div class="carousel-caption">
+                            <h2>STRONIC IMMIGRATION</h2>
+                            <p>Global mobility solutions</p>
+                            <a href="services.html" class="cta-button">Travel Now</a>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="IMAGES/shutter-speed-BQ9usyzHx_w-unsplash.jpg" alt="Pressure Cookers">
+                        <div class="carousel-caption">
+                            <h2>STRONIC MARKET</h2>
+                            <p>Premium kitchen essentials</p>
+                            <a href="products.html" class="cta-button">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                    <span class="dot" data-slide="4"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES HERO SECTION -->
+        <section class="services-hero">
+            <div class="container">
+                <div class="services-hero-wrapper">
+                    <div class="hero-image-container">
+                        <img src="IMAGES/global-business-9062781_1280.jpg" alt="Professional business consultation">
+                        <div class="image-overlay">
+                            <div class="overlay-content">
+                                <h3>25+ Years of Excellence</h3>
+                                <p>Trusted by thousands of clients</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-content">
+                        <h2>Your Quick Loan Solution</h2>
+                        <p>Your trusted partner for Asset Management</p>
+
+                        
+
+                        <div class="services-highlights">
+                            <div class="service-highlight">
+                                <div class="service-icon"> </div>
+                                <div class="service-info">
+                                    <h4>Financial Expertise</h4>
+                                    <p>Strategic consulting and wealth management</p>
+                                </div>
+                                
+                        
+                        <div class="hero-cta">
+                            <a href="services.html" class="cta-button primary">GET LOAN</a>
+                       
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- E-COMMERCE CARDS SECTION -->
+        <section class="simple-shop">
+            <div class="container">
+                <h2>🛒 Shop Our Pressure Cookers</h2>
+                <p>Premium quality at great prices - Pay with Airtel Money</p>
+                
+                <div class="products-container">
+                    <div class="product-box">
+                        <img src="IMAGES/1.jpg" alt="Stronic Pro 6L">
+                        <h3>Stronic Pro 6L</h3>
+                        <p>Stainless steel </p>
+                        <div class="price">UGX300000</div>
+                        <button onclick="addToCart(1, 'Stronic Pro 6L', 29.99)">Add to Cart</button>
+                    </div>
+                    
+                    <div class="product-box">
+                        <img src="IMAGES/vertex-designs-Qwwl75MPEK0-unsplash.jpg" alt="Stronic Smart 8L">
+                        <h3>Stronic Smart 8L</h3>
+                        <p>Electric with digital timer</p>
+                        <div class="price">UGX300000</div>
+                        <button onclick="addToCart(2, 'Stronic Smart 8L', 69.99)">Add to Cart</button>
+                    </div>
+                    
+                    <div class="product-box">
+                        <img src="IMAGES/pots-163888_1280.jpg" alt="Stronic Family 10L">
+                        <h3>Stronic Family 10L</h3>
+                        <p>Perfect for large families</p>
+                        <div class="price">UGX300000</div>
+                        <button onclick="addToCart(3, 'Stronic Family 10L', 39.99)">Add to Cart</button>
+                    </div>
+                    
+                    <div class="product-box">
+                        <img src="IMAGES/katherine-chase-VNBUJ6imfGs-unsplash.jpg" alt="Stronic Mini 3L">
+                        <h3>Stronic Mini 3L</h3>
+                        <p>Compact for small spaces</p>
+                        <div class="price">UGX300000</div>
+                        <button onclick="addToCart(4, 'Stronic Mini 3L', 24.99)">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="shop-footer">
+                    <p>🛡️ Secure payments with <strong>Airtel Money</strong> - Merchant Code: 123456</p>
+                    <a href="products.html" class="view-all">View All Products →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>STRONIC HOLDINGS</h3>
+                    <p>Your trusted partner in financial, legal, and immigration services</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="products.html">E-Commerce</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Payment</h4>
+                    <p>Secure payments with <strong>Airtel Mobile Money</strong></p>
+                    <p>Merchant Code: 123456</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Stronic Holdings. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script src="script.js"></script>
+    
+
+</body>
+</html>
